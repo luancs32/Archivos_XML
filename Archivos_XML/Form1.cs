@@ -89,13 +89,11 @@ namespace Archivos_XML
                 tablaDatos.Columns.Clear();
 
                 // Creamos unas columnas por defecto
-                tablaDatos.Columns.Add("Columna1");
-                //tama;ano del largo de la columna del dise;o del DataGridView.
+                tablaDatos.Columns.Add("Registro");
+               
                 
 
-
-
-                // 3. Guardamos la estructura vacía en el archivo XML físico
+                // . Guardamos la estructura vacía en el archivo XML físico
                 tablaDatos.WriteXml(rutaArchivoActual);
 
                 // Refrescamos el DataGridView
@@ -198,7 +196,7 @@ namespace Archivos_XML
                     // 4. Eliminamos el archivo físico del disco duro
                     File.Delete(rutaArchivoActual);
 
-                    // 5. Limpiamos la memoria y la pantalla para que quede en blanco
+                    // . Limpiamos la memoria y la pantalla para que quede en blanco
                     rutaArchivoActual = "";       // Olvidamos la ruta
                     tablaDatos.Clear();           // Borramos los datos de memoria
                     tablaDatos.Columns.Clear();   // Borramos las columnas

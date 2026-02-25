@@ -51,7 +51,7 @@
             // 
             // btnGuardarArchivo
             // 
-            this.btnGuardarArchivo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(130)))), ((int)(((byte)(153)))));
+            this.btnGuardarArchivo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(225)))), ((int)(((byte)(230)))), ((int)(((byte)(253)))));
             this.btnGuardarArchivo.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardarArchivo.Location = new System.Drawing.Point(811, 21);
             this.btnGuardarArchivo.Name = "btnGuardarArchivo";
@@ -63,7 +63,7 @@
             // 
             // btnEliminarFila
             // 
-            this.btnEliminarFila.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(161)))), ((int)(((byte)(161)))), ((int)(((byte)(247)))));
+            this.btnEliminarFila.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(161)))), ((int)(((byte)(161)))), ((int)(((byte)(160)))));
             this.btnEliminarFila.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEliminarFila.Location = new System.Drawing.Point(505, 78);
             this.btnEliminarFila.Name = "btnEliminarFila";
@@ -75,7 +75,7 @@
             // 
             // btnModificar
             // 
-            this.btnModificar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(209)))), ((int)(((byte)(240)))));
+            this.btnModificar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(150)))), ((int)(((byte)(140)))));
             this.btnModificar.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnModificar.Location = new System.Drawing.Point(361, 78);
             this.btnModificar.Name = "btnModificar";
@@ -87,7 +87,7 @@
             // 
             // btnCrear
             // 
-            this.btnCrear.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(137)))), ((int)(((byte)(211)))), ((int)(((byte)(133)))));
+            this.btnCrear.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(137)))), ((int)(((byte)(111)))), ((int)(((byte)(133)))));
             this.btnCrear.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCrear.Location = new System.Drawing.Point(217, 78);
             this.btnCrear.Name = "btnCrear";
@@ -99,7 +99,7 @@
             // 
             // btnAbrir
             // 
-            this.btnAbrir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(239)))), ((int)(((byte)(189)))));
+            this.btnAbrir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(239)))), ((int)(((byte)(160)))));
             this.btnAbrir.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAbrir.Location = new System.Drawing.Point(73, 78);
             this.btnAbrir.Name = "btnAbrir";
@@ -121,7 +121,7 @@
             // 
             // btnElimicarArchivo
             // 
-            this.btnElimicarArchivo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(161)))), ((int)(((byte)(161)))), ((int)(((byte)(247)))));
+            this.btnElimicarArchivo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(161)))), ((int)(((byte)(171)))), ((int)(((byte)(250)))));
             this.btnElimicarArchivo.Font = new System.Drawing.Font("Lucida Bright", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnElimicarArchivo.Location = new System.Drawing.Point(811, 78);
             this.btnElimicarArchivo.Name = "btnElimicarArchivo";
@@ -135,6 +135,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Beige;
             this.ClientSize = new System.Drawing.Size(1011, 636);
             this.Controls.Add(this.btnElimicarArchivo);
             this.Controls.Add(this.label1);
